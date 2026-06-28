@@ -1,0 +1,27 @@
+USE luna;
+
+CREATE TABLE login(
+	id int AUTO_INCREMENT PRIMARY KEY,
+	nome varchar(100) NOT null,
+    numero varchar(50),
+    email varchar(100) not null,
+    senha varchar(50)not null
+);
+
+CREATE TABLE categoria (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(100) NOT NULL,
+    descricao VARCHAR(255),
+    setor VARCHAR(100)
+);
+
+CREATE TABLE Produtos(
+	id int AUTO_INCREMENT PRIMARY KEY,
+    nome varchar(100) not null,
+    preco DECIMAL(10,2) not null,
+    descriçao varchar(255) not null, 
+    categoria_id INT NOT NULL,
+
+    FOREIGN KEY (categoria_id)
+        REFERENCES categoria(id)
+);
