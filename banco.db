@@ -1,0 +1,19 @@
+CREATE DATABASE luna1;
+USE luna1;
+
+CREATE TABLE login(
+	id int AUTO_INCREMENT PRIMARY KEY,
+	nome varchar(100) NOT null,
+    numero varchar(50),
+    email varchar(100) not null,
+    senha varchar(50)not null
+);
+
+CREATE TABLE Produtos(
+	id int AUTO_INCREMENT PRIMARY KEY,
+    nome varchar(100) not null,
+    preco DECIMAL(10,2) not null,
+    descricao varchar(255) not null, 
+    categoria varchar (100) not null,
+    imagem VARCHAR(255)
+);
