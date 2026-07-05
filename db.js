@@ -4,7 +4,7 @@ const conexao = mysql.createConnection({
     host: "localhost",
     user: "root",
     password: "",
-    database: "luna2"
+    database: "luna1"
 });
 
 conexao.connect((erro) => {
