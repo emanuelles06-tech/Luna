@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos - LUNA Papelaria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">
+        <img src="luna.png" alt="Logo Luna">
+        <h2>LUNA Papelaria</h2>
+    </div>
+
+    <ul class="menu">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="produtos.html">Produtos</a></li>
+        <li><a href="carrinho.html">Carrinho</a></li>
+    </ul>
+</nav>
+
+<div class="categoria">
+
+    <!-- CAIXA DE BUSCA -->
+    <div class="search-bar-produtos">
+        <input
+            type="text"
+            id="campo-busca-produtos"
+            placeholder="Buscar produtos..."
+            autocomplete="off">
+    </div>
+
+    <p id="mensagem-sem-resultado" style="display:none; text-align:center;">
+        Nenhum produto encontrado.
+    </p>
+
+    <!-- CADERNOS -->
+    <div class="categoria-produtos" id="cadernos">
+
+        <h1>Cadernos</h1>
+
+        <div class="product-list">
+
+            <div class="product">
+                <div class="product-info">
+                    <h3>Caderno Universitário</h3>
+                    <p class="price">R$  ̶2̶5̶,̶0̶0̶ /9,99  </p>
+                </div>
+
+                <button class="btn btn-primary"
+                    onclick="adicionarCarrinho('Caderno Universitário',9.99)">
+                    Adicionar
+                </button>
+            </div>
+
+            <div class="product">
+                <div class="product-info">
+                    <h3>Caderno Brochura</h3>
+                    <p class="price">R$ 18,00</p>
+                </div>
+
+                <button class="btn btn-primary"
+                    onclick="adicionarCarrinho('Caderno Brochura',18.00)">
+                    Adicionar
+                </button>
+            </div>
+
+            <div class="product">
+                <div class="product-info">
+                    <h3>Caderno Inteligente</h3>
+                    <p class="price">R$ 59,90</p>
+                </div>
+
+                <button class="btn btn-primary"
+                    onclick="adicionarCarrinho('Caderno Inteligente',59.90)">
+                    Adicionar
+                </button>
+            </div>
+            <br>
+
+            <a href="home.html" class="btn btn-success">
+                Voltar
+            </a>
+        </div>
+
+    </div>
+
+        <!-- CANETAS -->
+        <div class="categoria-produtos" id="canetas">
+
+            <h1>Canetas</h1>
+    
+            <div class="product-list">
+    
+                <div class="product">
+                    <div class="product-info">
+                        <h3>Caneta Azul</h3>
+                        <p class="price">R$ 2,50</p>
+                    </div>
+    
+                    <button class="btn btn-primary"
+                        onclick="adicionarCarrinho('Caneta Azul',2.50)">
+                        Adicionar
+                    </button>
+                </div>
+    
+                <div class="product">
+                    <div class="product-info">
+                        <h3>Caneta Preta</h3>
+                        <p class="price">R$ 2,50</p>
+                    </div>
+    
+                    <button class="btn btn-primary"
+                        onclick="adicionarCarrinho('Caneta Preta',2.50)">
+                        Adicionar
+                    </button>
+                </div>
+    
+                <div class="product">
+                    <div class="product-info">
+                        <h3>Caneta Vermelha</h3>
+                        <p class="price">R$ 2,50</p>
+                    </div>
+    
+                    <button class="btn btn-primary"
+                        onclick="adicionarCarrinho('Caneta Vermelha',2.50)">
+                        Adicionar
+                    </button>
+                </div>
+    
+            </div>
+            <br>
+
+            <a href="home.html" class="btn btn-success">
+                Voltar
+            </a>
+        </div>
+    
+        <!-- MATERIAIS ESCOLARES -->
+        <div class="categoria-produtos" id="materiais">
+    
+            <h1>Materiais Escolares</h1>
+    
+            <div class="product-list">
+    
+                <div class="product">
+                    <div class="product-info">
+                        <h3>Lápis HB</h3>
+                        <p class="price">R$ 1,80</p>
+                    </div>
+    
+                    <button class="btn btn-primary"
+                        onclick="adicionarCarrinho('Lápis HB',1.80)">
+                        Adicionar
+                    </button>
+                </div>
+    
+                <div class="product">
+                    <div class="product-info">
+                        <h3>Borracha Branca</h3>
+                        <p class="price">R$ 2,00</p>
+                    </div>
+    
+                    <button class="btn btn-primary"
+                        onclick="adicionarCarrinho('Borracha Branca',2.00)">
+                        Adicionar
+                    </button>
+                </div>
+    
+                <div class="product">
+                    <div class="product-info">
+                        <h3>Apontador com Depósito</h3>
+                        <p class="price">R$ 5,50</p>
+                    </div>
+    
+                    <button class="btn btn-primary"
+                        onclick="adicionarCarrinho('Apontador com Depósito',5.50)">
+                        Adicionar
+                    </button>
+                </div>
+    
+            </div>
+            <br>
+
+            <a href="home.html" class="btn btn-success">
+                Voltar
+            </a>
+        </div>
+
+            <!-- ESCRITÓRIO -->
+            <div class="categoria-produtos" id="escritorio">
+        <h1>Escritório</h1>
+
+        <div class="product-list">
+
+            <div class="product">
+                <div class="product-info">
+                    <h3>Grampeador</h3>
+                    <p class="price">R$ 19,90</p>
+                </div>
+
+                <button class="btn btn-primary"
+                    onclick="adicionarCarrinho('Grampeador',19.90)">
+                    Adicionar
+                </button>
+            </div>
+
+            <div class="product">
+                <div class="product-info">
+                    <h3>Kit de Marca Texto</h3>
+                    <p class="price">R$ 24,00</p>
+                </div>
+
+                <button class="btn btn-primary"
+                    onclick="adicionarCarrinho('Kit de Marca Texto',24.00)">
+                    Adicionar
+                </button>
+            </div>
+
+            <div class="product">
+                <div class="product-info">
+                    <h3>Cola Bastão</h3>
+                    <p class="price">R$ 7,50</p>
+                </div>
+
+                <button class="btn btn-primary"
+                    onclick="adicionarCarrinho('Cola Bastão',7.50)">
+                    Adicionar
+                </button>
+            </div>
+
+        </div>
+
+        <br>
+
+        <a href="home.html" class="btn btn-success">
+            Voltar
+        </a>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 LUNA Papelaria</p>
+    <p>IFSC - Informática para Internet</p>
+</footer>
+
+<script src="produtos.js"></script>
+<script src="busca.js"></script>
+
+</body>
+</html>
